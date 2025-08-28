@@ -8,7 +8,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
 from reportlab.lib.styles import getSampleStyleSheet
 
 # 🔑 Coloque sua chave da API do Shodan
-SHODAN_API_KEY = "IwLPVOzAWeIKFrN2SIF19eCDYgyzeXPu"
+SHODAN_API_KEY = "" #coloque sua chave aqui
 
 # Lista de cabeçalhos de segurança recomendados
 security_headers = [
